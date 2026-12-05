@@ -6,7 +6,7 @@ Ornament packs for [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin), 
 
 ### Hatsune Miku: Project Mirai 2
 
-Figures and objects from the game. [Release page](../../releases/tag/miku-pm2) · [Preview]([https://OWNER.github.io/REPO/miku-pm2/](https://zappic3.github.io/Ornaments-for-KOReaders-Bookshelf/miku-pm2/))
+Figures and objects from the game. [Release page](../../releases/tag/miku-pm2) · [Preview](https://zappic3.github.io/Ornaments-for-KOReaders-Bookshelf/miku-pm2/)
 
 | Pack | Contents |
 |---|---|
@@ -21,7 +21,7 @@ Figures and objects from the game. [Release page](../../releases/tag/miku-pm2) �
 
 Download a pack from the list above or from the [Releases](../../releases) page. Each pack is a separate zip file, so you only download what you want.
 
-The [preview site](https://zappic3.github.io/Ornaments-for-KOReaders-Bookshelf/) shows the contents of every pack. Its [pack builder]([https://OWNER.github.io/REPO](https://zappic3.github.io/Ornaments-for-KOReaders-Bookshelf/builder/) lets you put together your own selection: choose which parts to include, remove single images, and switch the outline on or off. The outline can also be given a different width and colour. The builder creates the zip in your browser and includes a matching `ornaments.json` with the descriptions.
+The [preview site](https://zappic3.github.io/Ornaments-for-KOReaders-Bookshelf/) shows the contents of every pack. Its [pack builder](https://zappic3.github.io/Ornaments-for-KOReaders-Bookshelf/builder/) lets you put together your own selection: choose which parts to include, remove single images, and switch the outline on or off. The outline can also be given a different width and colour. The builder creates the zip in your browser and includes a matching `ornaments.json` with the descriptions.
 
 To install a pack, extract the zip into Bookshelf's ornaments folder on your reader:
 
